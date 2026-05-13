@@ -117,6 +117,8 @@ A curated list of awesome JSON datasets that don't require authentication.
   * [Province of Madrid Educational Centers (non-university)](https://datos.comunidad.madrid/catalogo/dataset/ae433b7e-98f7-4547-8aa5-6ada557a429f/resource/21424b1c-6465-4db9-a5e3-6ddf180c634b/download/centros_educativos.json)
 
 > Pro Tip: At [https://datos.gob.es/](https://datos.gob.es/catalogo?res_format_label=JSON) you can filter all kinds of public Spanish data. From universities to local and regional government institutions.
+* European Union
+  * [EU Holidays Data](https://github.com/eu-data-commons/eu-holidays-data) - Public holidays for 30 European countries in 25 languages (JSON + CSV, CC0).
 
 ## Historical Events
 * Languages
